@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Inventaris & E-Katalog Tekstil</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+    <!-- CSS Utama -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- SIDEBAR KIRI -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <i class='bx bx-layer icon-logo'></i>
+            <span class="logo-name">KatalogKu</span>
+            <i class='bx bx-x close-btn' id="close-sidebar"></i>
+        </div>
+
+        <ul class="nav-links">
+            <li>
+                <a href="dashboard.html" class="active">
+                    <i class='bx bx-grid-alt'></i>
+                    <span class="link-name">Dashboard</span>
+                </a>
+            </li>
+            <li>
+                <a href="katalog.html">
+                    <i class='bx bx-store-alt'></i>
+                    <span class="link-name">E-Katalog</span>
+                </a>
+            </li>
+            <li class="nav-section">MANAJEMEN GUDANG</li>
+            <li>
+                <a href="produk-list.html">
+                    <i class='bx bx-box'></i>
+                    <span class="link-name">Data Produk</span>
+                </a>
+            </li>
+            <li>
+                <a href="roll-list.html">
+                    <i class='bx bx-cylinder'></i>
+                    <span class="link-name">Stok Gulungan</span>
+                </a>
+            </li>
+            <li>
+                <a href="transaksi-form.html">
+                    <i class='bx bx-transfer'></i>
+                    <span class="link-name">Transaksi</span>
+                </a>
+            </li>
+        </ul>
+    </aside>
+
+    <!-- WRAPPER KONTEN KANAN -->
+    <div class="main-wrapper">
+
+        <!-- NAVBAR -->
+        <header class="navbar">
+            <div class="nav-left">
+                <i class='bx bx-menu' id="toggle-sidebar"></i>
+                <h2 class="page-title">Dashboard</h2>
+            </div>
+
+            <div class="nav-right">
+                <div class="user-profile">
+                    <span class="user-name">Admin Gudang</span>
+                    <i class='bx bx-user-circle avatar'></i>
+                    <a href="login.html" class="user-logout-btn" title="Keluar">
+                        <i class='bx bx-log-out'></i> Keluar
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- KONTEN UTAMA -->
+        <main class="content-area">
+
+            <!-- Banner Sambutan & Aksi Cepat -->
+            <div class="card" style="margin-bottom: 24px; background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); color: #ffffff;">
+                <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px;">
+                    <div>
+                        <h2 style="font-size: 22px; font-weight: 700; margin-bottom: 6px;">Selamat Datang di KatalogKu</h2>
+                        <p style="color: #94a3b8; font-size: 14px;">Sistem terintegrasi inventaris gudang tekstil, pemotongan roll, dan katalog publik.</p>
+                    </div>
+                    <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                        <a href="produk-form.html" class="btn-primary" style="background:#2563eb; border:none; display:inline-flex; align-items:center; gap:6px;">
+                            <i class='bx bx-plus-circle'></i> Tambah Produk
+                        </a>
+                        <a href="transaksi-form.html" class="btn-primary" style="background:#059669; border:none; display:inline-flex; align-items:center; gap:6px;">
+                            <i class='bx bx-transfer'></i> Catat Transaksi
+                        </a>
+                        <a href="katalog.html" class="btn-secondary" style="background:rgba(255,255,255,0.1); color:#fff; border:1px solid rgba(255,255,255,0.2); display:inline-flex; align-items:center; gap:6px;">
+                            <i class='bx bx-store'></i> Buka E-Katalog
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ringkasan Statistik Interaktif -->
+            <div class="stat-grid">
+                <a href="produk-list.html" class="stat-card" style="text-decoration: none;">
+                    <div class="stat-icon" style="background: #e0f2fe; color: #0284c7;">
+                        <i class='bx bx-box'></i>
+                    </div>
+                    <div>
+                        <div class="stat-val">24</div>
+                        <div class="stat-label">Total Master Produk</div>
+                    </div>
+                </a>
+
+                <a href="roll-list.html" class="stat-card" style="text-decoration: none;">
+                    <div class="stat-icon" style="background: #dcfce7; color: #16a34a;">
+                        <i class='bx bx-cylinder'></i>
+                    </div>
+                    <div>
+                        <div class="stat-val">158</div>
+                        <div class="stat-label">Total Roll Kain Aktif</div>
+                    </div>
+                </a>
+
+                <a href="roll-list.html" class="stat-card" style="text-decoration: none;">
+                    <div class="stat-icon" style="background: #fee2e2; color: #dc2626;">
+                        <i class='bx bx-error-circle'></i>
+                    </div>
+                    <div>
+                        <div class="stat-val">3</div>
+                        <div class="stat-label">Stok Roll Habis / Kritis</div>
+                    </div>
+                </a>
+
+                <a href="transaksi-form.html" class="stat-card" style="text-decoration: none;">
+                    <div class="stat-icon" style="background: #fef3c7; color: #d97706;">
+                        <i class='bx bx-transfer-alt'></i>
+                    </div>
+                    <div>
+                        <div class="stat-val">18</div>
+                        <div class="stat-label">Transaksi Bulan Ini</div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- TABEL STATUS STOK KRITIS & PERLU TINDAKAN -->
+            <div class="card">
+                <div class="page-header flex-between" style="margin-bottom: 16px;">
+                    <div>
+                        <h3 style="font-size: 16px; font-weight: 700; color: var(--text-main);">
+                            <i class='bx bx-bell text-warning'></i> Gulungan Kain Butuh Perhatian
+                        </h3>
+                        <p class="text-muted" style="font-size: 13px;">Daftar gulungan dengan sisa meter kritis atau habis.</p>
+                    </div>
+                    <a href="roll-list.html" class="btn-secondary" style="font-size: 13px;">
+                        Lihat Semua Roll <i class='bx bx-right-arrow-alt'></i>
+                    </a>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Kode Roll</th>
+                                <th>Nama Kain</th>
+                                <th>Lokasi Rak</th>
+                                <th>Sisa Meter</th>
+                                <th>Status</th>
+                                <th class="text-center">Aksi Cepat</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><span class="fw-600">RLL-RYN-012</span></td>
+                                <td>Rayon Viscose (Hitam)</td>
+                                <td>B-03 (Rak Tengah)</td>
+                                <td><span class="fw-700 text-danger">0.00 m</span></td>
+                                <td><span class="badge badge-danger">Habis</span></td>
+                                <td class="text-center">
+                                    <a href="transaksi-form.html" class="btn-primary" style="padding: 4px 10px; font-size: 12px; display:inline-flex; align-items:center; gap:4px;">
+                                        <i class='bx bx-plus'></i> Restok
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><span class="fw-600">RLL-LNN-005</span></td>
+                                <td>Linen Rami (Putih Tulang)</td>
+                                <td>C-02 (Rak Bawah)</td>
+                                <td><span class="fw-700 text-warning">45.00 m</span></td>
+                                <td><span class="badge badge-warning">Rusak</span></td>
+                                <td class="text-center">
+                                    <a href="roll-list.html" class="btn-secondary" style="padding: 4px 10px; font-size: 12px; display:inline-flex; align-items:center; gap:4px;">
+                                        <i class='bx bx-show'></i> Cek Fisik
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><span class="fw-600">RLL-KTN-001</span></td>
+                                <td>Katun Toyobo Fodu (Navy)</td>
+                                <td>A-01 (Rak Atas)</td>
+                                <td><span class="fw-700 text-success">85.50 m</span></td>
+                                <td><span class="badge badge-success">Tersedia</span></td>
+                                <td class="text-center">
+                                    <a href="transaksi-form.html" class="btn-secondary" style="padding: 4px 10px; font-size: 12px; display:inline-flex; align-items:center; gap:4px;">
+                                        <i class='bx bx-cut'></i> Potong Kain
+                                    </a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Script Toggle Sidebar -->
+    <script>
+        const sidebar = document.getElementById('sidebar');
+        const toggleBtn = document.getElementById('toggle-sidebar');
+        const closeBtn = document.getElementById('close-sidebar');
+
+        toggleBtn.addEventListener('click', () => sidebar.classList.toggle('active'));
+        closeBtn.addEventListener('click', () => sidebar.classList.remove('active'));
+    </script>
+</body>
+
+</html>
