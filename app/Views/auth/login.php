@@ -56,7 +56,7 @@
                     <div class="input-icon-wrapper">
                         <i class='bx bx-envelope'></i>
                         <input type="email" id="email" name="email" class="form-control"
-                            placeholder="admin@katalogku.com" value="<?= esc(old('email')) ?>" required autofocus>
+                            placeholder="nama@email.com" value="<?= esc(old('email')) ?>" required autofocus>
                     </div>
                 </div>
 
@@ -84,13 +84,6 @@
                     Masuk ke Sistem <i class='bx bx-right-arrow-alt'></i>
                 </button>
             </form>
-
-            <!-- Akun Demo Info -->
-            <div style="margin-top: 18px; padding: 12px; background: #f8fafc; border: 1px dashed var(--border-color); border-radius: 6px; font-size: 12px; color: var(--text-muted);">
-                <div style="font-weight: 600; color: var(--text-main); margin-bottom: 4px;"><i class='bx bx-info-circle'></i> Akun Demo Tersedia:</div>
-                <div>• Admin: <code>admin@katalogku.com</code> / <code>admin123</code></div>
-                <div>• Staff: <code>staff@katalogku.com</code> / <code>staff123</code></div>
-            </div>
 
             <!-- Link ke E-Katalog Publik -->
             <div class="login-footer">

@@ -1,0 +1,49 @@
+#--------------------------------------------------------------------
+# Environment & Konfigurasi Sensitif
+#--------------------------------------------------------------------
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+#--------------------------------------------------------------------
+# Dependencies & Cache
+#--------------------------------------------------------------------
+vendor/
+node_modules/
+.phpunit.result.cache
+composer.phar
+
+#--------------------------------------------------------------------
+# CodeIgniter 4 Writable (Log, Session, Cache, Debugbar)
+#--------------------------------------------------------------------
+writable/cache/*
+!writable/cache/index.html
+!writable/cache/.htaccess
+
+writable/logs/*
+!writable/logs/index.html
+!writable/logs/.htaccess
+
+writable/session/*
+!writable/session/index.html
+!writable/session/.htaccess
+
+writable/debugbar/*
+!writable/debugbar/index.html
+
+writable/uploads/*
+!writable/uploads/index.html
+
+#--------------------------------------------------------------------
+# OS & Editor / IDE
+#--------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

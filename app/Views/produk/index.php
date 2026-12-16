@@ -76,7 +76,7 @@
                     <?php $no = 1; foreach ($produkList as $p): ?>
                         <?php
                         $imgSrc = !empty($p['foto']) && file_exists(FCPATH . 'uploads/produk/' . $p['foto'])
-                            ? base_url('uploads/produk/' . $p['foto'])
+                            ? base_url('uploads/produk/' . rawurlencode($p['foto']))
                             : 'https://placehold.co/100x100/e2e8f0/64748b?text=' . urlencode(substr($p['nama_kain'], 0, 8));
                         ?>
                         <tr data-kategori="<?= esc(strtolower($p['nama_kategori'])) ?>">

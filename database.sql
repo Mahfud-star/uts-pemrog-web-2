@@ -181,16 +181,6 @@ SELECT
       WHERE YEAR(tanggal) = YEAR(CURDATE())
         AND MONTH(tanggal) = MONTH(CURDATE()))                            AS transaksi_bulan_ini;
 
--- =====================================================
--- DATA CONTOH (Password di-hash dengan password_hash() PHP)
--- Password demo admin: admin123
--- Password demo staff: staff123
--- =====================================================
-INSERT INTO users (nama, email, password, role) VALUES
-('Admin Gudang', 'admin@katalogku.com', '$2y$10$wEkgK2JjPZkEa00c6d7E4.0wE18eYkHqU3Xq5s2v1B9mN0u9zLd6W', 'admin'),
-('Staff Gudang', 'staff@katalogku.com', '$2y$10$tZmgG7UjOZlFa11d7e8F5.1xF29fZlIrV4Yr6t3w2C0nO1v0aMe7X', 'staff')
-ON DUPLICATE KEY UPDATE nama=VALUES(nama);
-
 INSERT INTO kategori (nama_kategori) VALUES ('Katun'), ('Rayon'), ('Linen')
 ON DUPLICATE KEY UPDATE nama_kategori=VALUES(nama_kategori);
 

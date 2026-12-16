@@ -47,6 +47,9 @@ class Auth extends BaseController
             return redirect()->back()->withInput();
         }
 
+        // Regenerasi session ID untuk mencegah session fixation
+        session()->regenerate();
+
         // Simpan data login ke session
         session()->set([
             'id_user'   => $user['id_user'],
